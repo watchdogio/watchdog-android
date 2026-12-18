@@ -3,10 +3,16 @@
   <modelVersion>4.0.0</modelVersion>
   <groupId>io.watchdog</groupId>
   <artifactId>watchdog-android</artifactId>
-  <version>0.1.0</version>
+  <version>0.1.1</version>
   <name>Watchdog for Android</name>
   <description>First-party screen views and custom actions for Watchdog.io</description>
   <url>https://github.com/watchdogio/watchdog-android</url>
+  <licenses>
+    <license>
+      <name>MIT License</name>
+      <url>https://github.com/watchdogio/watchdog-android/blob/main/LICENSE</url>
+    </license>
+  </licenses>
   <developers>
     <developer>
       <id>watchdogio</id>
