@@ -1,12 +1,12 @@
 # Watchdog for Android and Kotlin
 
-[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-android/releases/tag/v0.1.1)
+[![GitHub v0.1.1](https://img.shields.io/badge/GitHub-v0.1.1-24292f)](https://github.com/watchdogio/watchdog-android/releases/tag/v0.1.1) [![Maven Central pending](https://img.shields.io/badge/Maven%20Central-pending-966100)](#install)
 
 Track screen views and actions from Android with cancellable Kotlin coroutines and OkHttp.
 
 ## Install
 
-[Download the v0.1.1 source](https://github.com/watchdogio/watchdog-android/archive/refs/tags/v0.1.1.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-android/releases/tag/v0.1.1).
+Maven Central publication is pending. [Download the v0.1.1 source](https://github.com/watchdogio/watchdog-android/archive/refs/tags/v0.1.1.zip), extract it and run `mvn install` in the extracted directory with Maven 3.9 and JDK 17. Add `mavenLocal()` to the dependency repositories in `settings.gradle.kts` for the local build.
 
 Use Android API 21+ and a Kotlin 2.2 compatible build. With `mavenCentral()` enabled, add the dependency in the app module's `build.gradle.kts`.
 
