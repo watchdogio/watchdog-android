@@ -1,10 +1,12 @@
 # Watchdog for Android and Kotlin
 
+[![GitHub v0.1.0](https://img.shields.io/badge/GitHub-v0.1.0-24292f)](https://github.com/watchdogio/watchdog-android/releases/tag/v0.1.0)
+
 Track screen views and actions from Android with cancellable Kotlin coroutines and OkHttp.
 
 ## Install
 
-Version 0.1.0 is in preparation. The registry commands below apply after publication. For local testing, see [Development](#development).
+[Download the v0.1.0 source](https://github.com/watchdogio/watchdog-android/archive/refs/tags/v0.1.0.zip) or see [Development](#development) for local setup. For current registry availability, check the [release notes](https://github.com/watchdogio/watchdog-android/releases/tag/v0.1.0).
 
 Use Android API 21+ and a Kotlin 2.2 compatible build. With `mavenCentral()` enabled, add the dependency in the app module's `build.gradle.kts`.
 
